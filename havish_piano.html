@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Havish Piano — AI Piano Learning Studio</title>
+<style>
+:root{--bg:#0b1020;--panel:#151d33;--panel2:#1b2742;--text:#f5f7ff;--muted:#a9b4cf;--cyan:#55e3dc;--purple:#a78bfa;--pink:#ff83bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#24305b 0,#0b1020 42%);color:var(--text);font:16px/1.5 Inter,system-ui,Segoe UI,Arial}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px max(5vw,20px);border-bottom:1px solid #ffffff18;position:sticky;top:0;background:#0b1020df;backdrop-filter:blur(12px);z-index:5}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.7px}.logo span{color:var(--cyan)}nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:14px}
+main{max-width:1120px;margin:auto;padding:42px 22px 80px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:35px 0 45px}
+.eyebrow{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.04;letter-spacing:-2px;margin:13px 0 18px}.gradient{background:linear-gradient(90deg,var(--cyan),#a78bfa 70%);-webkit-background-clip:text;color:transparent}
+p{color:var(--muted)}.hero p{font-size:18px;max-width:580px}.hero-card,.panel{background:linear-gradient(145deg,#1b2744,#111a2e);border:1px solid #ffffff18;border-radius:22px;padding:24px;box-shadow:0 18px 60px #0004}
+.keyboard-art{height:190px;display:flex;align-items:flex-end;justify-content:center;padding:20px;background:linear-gradient(135deg,#202d50,#11182c);border-radius:16px;overflow:hidden}
+.key{height:125px;width:42px;background:#f8f9ff;border:1px solid #aab1c4;border-radius:0 0 6px 6px;position:relative}.key.black{height:78px;width:25px;background:#171b29;margin:0 -13px;z-index:2;border:1px solid #05070d;border-radius:0 0 5px 5px}.key.active{background:var(--cyan);box-shadow:0 0 22px #55e3dc88}
+h2{font-size:27px;margin:0 0 8px;letter-spacing:-.6px}.sub{margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.wide{grid-column:1/-1}
+label{display:block;font-size:13px;color:#d7def1;font-weight:700;margin:12px 0 7px}
+input,select{width:100%;background:#0d1528;border:1px solid #34415f;color:white;border-radius:11px;padding:13px 14px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--cyan)}
+button{border:0;border-radius:12px;padding:12px 18px;background:linear-gradient(100deg,var(--cyan),#8c9cff);color:#081222;font-weight:900;cursor:pointer;font-size:14px}button.secondary{background:#293653;color:#eef2ff;border:1px solid #465477}button:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.notes{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.note{padding:9px 13px;border-radius:10px;background:#263653;border:1px solid #455879;font-weight:800;color:var(--cyan);font-family:ui-monospace,monospace}
+.mutedbox{background:#0d1528;border:1px solid #34415f;border-radius:14px;padding:16px;color:var(--muted)}
+.video{aspect-ratio:16/9;background:linear-gradient(135deg,#27365b,#11182a);border-radius:16px;display:grid;place-items:center;text-align:center;padding:20px;border:1px solid #52658d}
+.play{width:62px;height:62px;border-radius:50%;background:var(--cyan);color:#081222;display:grid;place-items:center;font-size:24px;margin:0 auto 12px}
+.step{display:flex;gap:13px;margin:13px 0;align-items:flex-start}.num{background:#263653;color:var(--cyan);border-radius:10px;width:30px;height:30px;display:grid;place-items:center;font-weight:900;flex-shrink:0}
+.piano{display:flex;justify-content:center;overflow-x:auto;padding:12px 4px 3px}.pkey{min-width:48px;height:135px;background:#fff;border:1px solid #b8c0d0;border-radius:0 0 7px 7px;color:#24304a;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font-size:11px;position:relative}.pkey.on{background:#55e3dc;box-shadow:inset 0 0 0 2px #1c9e9a}.pkey small{font-weight:800}.footer{text-align:center;color:#8491af;font-size:13px;margin-top:45px}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.hero{padding-top:20px}nav{display:none}main{padding-top:25px}.wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<header><div class="logo">♫ Havish<span>Piano</span></div><nav><a href="#studio">Song Studio</a><a href="#tutor">AI Setup Tutor</a><a href="#practice">Practice</a></nav></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">Your personal piano learning studio</div><h1>Turn any song into your <span class="gradient">piano journey.</span></h1><p>Learn notes in letter-and-octave format, practise with an interactive keyboard, and follow clear setup lessons for your Yamaha PSR-I300.</p><a href="#studio"><button>Start learning&nbsp; →</button></a></div>
+ <div class="hero-card"><div class="eyebrow">Made for beginners</div><h2 style="margin-top:8px">Your Yamaha PSR-I300</h2><p>Song notes • instrument setup • guided practice</p><div class="keyboard-art"><div class="key"></div><div class="key black"></div><div class="key"></div><div class="key black"></div><div class="key"></div><div class="key"></div><div class="key black"></div><div class="key"></div><div class="key black"></div><div class="key"></div><div class="key"></div><div class="key black"></div><div class="key"></div></div></div>
+</section>
+<section id="studio" class="panel">
+ <div class="eyebrow">01 / Song studio</div><h2>Choose a song to learn</h2><p class="sub">Enter a song title. This starter version demonstrates the workflow with an original practice melody.</p>
+ <div class="grid"><div><label for="song">Song name</label><input id="song" placeholder="e.g. My favourite song"></div><div><label for="level">Your level</label><select id="level"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div></div>
+ <div class="actions"><button id="generate">Generate practice notes</button><button class="secondary" id="example">Try sample melody</button></div>
+ <div id="result" class="mutedbox" style="margin-top:18px">Your notes will appear here. Example format: G4, A4, B4.</div>
+</section>
+<section id="tutor" class="panel" style="margin-top:22px">
+ <div class="eyebrow">02 / Yamaha setup tutor</div><h2>Song-specific keyboard setup</h2><p class="sub">A guided lesson layout for your Yamaha PSR-I300.</p>
+ <div class="grid">
+  <div><div class="video"><div><div class="play">▶</div><strong id="videoTitle">Your setup lesson preview</strong><p id="videoDesc">Choose a song above to prepare a lesson outline.</p><small>Video generation connection required for a real AI-generated video.</small></div></div></div>
+  <div><h3 style="margin-top:0">Setup walkthrough</h3><div id="steps"><div class="step"><span class="num">1</span><div><b>Choose a voice</b><br><span style="color:var(--muted)">Start with a piano voice for a clear beginner sound.</span></div></div><div class="step"><span class="num">2</span><div><b>Set the tempo</b><br><span style="color:var(--muted)">Begin slowly, then increase the speed as you improve.</span></div></div><div class="step"><span class="num">3</span><div><b>Try accompaniment</b><br><span style="color:var(--muted)">Use a suitable style only if the arrangement needs it.</span></div></div></div></div>
+ </div>
+</section>
+<section id="practice" class="panel" style="margin-top:22px">
+ <div class="eyebrow">03 / Interactive practice</div><h2>Play the notes</h2><p class="sub">Click a key to hear its pitch. Use the sample melody to light up the suggested keys.</p>
+ <div class="piano" id="piano"></div><div class="actions"><button class="secondary" id="playMelody">▶ Play sample melody</button><button class="secondary" id="stop">Stop</button></div><div id="nowPlaying" style="color:var(--muted);margin-top:12px">Ready to practise.</div>
+</section>
+<div class="footer">Havish Piano • A learning prototype. Song-specific transcription and generated video require connected AI services.</div>
+</main>
+<script>
+const sample=['G4','G4','A4','G4','C5','B4'];
+const frequencies={C:261.63,D:293.66,E:329.63,F:349.23,G:392,A:440,B:493.88};
+let audioCtx=null, timers=[];
+function playNote(note,duration=0.38){const m=note.match(/^([A-G])(#?)(\d)$/);if(!m)return;let f=frequencies[m[1]]*(m[2]?1.05946:1)*Math.pow(2,Number(m[3])-4);audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.16,audioCtx.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+duration);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+duration+.03)}
+function renderNotes(notes,title){document.getElementById('result').innerHTML='<b>'+title+'</b><div class="notes">'+notes.map(n=>'<span class="note">'+n+'</span>').join('')+'</div><small>Practice example only. For accurate notes for a specific commercial song, use an authorized score or connect a licensed transcription service.</small>';document.getElementById('videoTitle').textContent=title+' — setup lesson';document.getElementById('videoDesc').textContent='Suggested setup outline prepared. A real generated video needs an AI video service connection.';document.getElementById('nowPlaying').textContent='Loaded: '+notes.join(' · ')}
+document.getElementById('example').onclick=()=>renderNotes(sample,'Original beginner practice melody');
+document.getElementById('generate').onclick=()=>{const s=document.getElementById('song').value.trim();if(!s){document.getElementById('result').textContent='Please enter a song name first.';return}document.getElementById('result').innerHTML='<b>Ready to prepare: '+s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))+'</b><p>This prototype does not yet have a connected music-transcription AI. For now, try the original sample melody or add your own notes when the full editor is connected.</p>';document.getElementById('videoTitle').textContent=s+' — setup lesson outline';document.getElementById('videoDesc').textContent='A future AI service will create a song-specific PSR-I300 setup video.';document.getElementById('steps').innerHTML='<div class="step"><span class="num">1</span><div><b>Voice</b><br><span style="color:var(--muted)">Start with Grand Piano; choose another voice to match the arrangement.</span></div></div><div class="step"><span class="num">2</span><div><b>Tempo</b><br><span style="color:var(--muted)">Set a comfortable practice speed, then adjust by ear.</span></div></div><div class="step"><span class="num">3</span><div><b>Style</b><br><span style="color:var(--muted)">Choose accompaniment only when it suits the song.</span></div></div>'};
+const piano=document.getElementById('piano');const keys=['C4','D4','E4','F4','G4','A4','B4','C5'];keys.forEach(n=>{const k=document.createElement('button');k.className='pkey';k.innerHTML='<small>'+n+'</small>';k.onclick=()=>{playNote(n);document.getElementById('nowPlaying').textContent='Playing '+n};piano.appendChild(k)});
+function clearTimers(){timers.forEach(clearTimeout);timers=[];document.querySelectorAll('.pkey').forEach(k=>k.classList.remove('on'))}
+document.getElementById('playMelody').onclick=()=>{clearTimers();sample.forEach((n,i)=>timers.push(setTimeout(()=>{playNote(n,.32);document.getElementById('nowPlaying').textContent='Now playing '+n;document.querySelectorAll('.pkey').forEach(k=>k.classList.toggle('on',k.textContent===n))},i*450)))};
+document.getElementById('stop').onclick=()=>{clearTimers();document.getElementById('nowPlaying').textContent='Stopped.'};
+</script>
+</body></html>
